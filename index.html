@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Pleurale sykdommer og prosedyrer — Lungemedisinsk avdeling, St. Olavs hospital</title>
+<style>
+  :root { --blå:#1a3a5c; --mellomblå:#2563a8; --lyseblå:#dbeafe; --grønn:#166534; --grønnbg:#dcfce7;
+    --grå:#374151; --kant:#e5e7eb; --lysgul:#fef3c7; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Segoe UI',system-ui,sans-serif; color:var(--grå); background:#f8fafc; line-height:1.6; }
+  header { background:var(--blå); color:#fff; padding:2.2rem 1.5rem 1.8rem; text-align:center; }
+  header h1 { font-size:2rem; font-weight:700; margin-bottom:.4rem; }
+  header .sub { font-size:1rem; opacity:.88; max-width:700px; margin:0 auto; }
+  .badges { margin-top:1rem; display:flex; flex-wrap:wrap; gap:.5rem; justify-content:center; }
+  .badge { background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.3); border-radius:999px; font-size:.78rem; padding:.2rem .75rem; }
+  .ki-varsel { color:#b42318; background:#fef3f2; border-left:4px solid #d92d20; border-radius:4px; padding:6px 10px; margin:6px auto 10px; font-size:14px; font-weight:600; max-width:700px; text-align:left; }
+  .container { max-width:980px; margin:0 auto; padding:1.5rem 1rem 4rem; }
+  h2.seksjonstit { font-size:1.25rem; color:var(--blå); font-weight:700; border-bottom:2px solid var(--mellomblå); padding-bottom:.4rem; margin:1rem 0 1rem; }
+  h3 { color:var(--blå); font-size:1.02rem; margin:1.3rem 0 .5rem; }
+  p, li { font-size:.93rem; }
+  ul, ol { padding-left:1.3rem; margin:.4rem 0 .8rem; }
+  li { margin:.3rem 0; }
+  a { color:var(--mellomblå); }
+  .info { background:var(--lyseblå); border-left:4px solid var(--mellomblå); border-radius:6px; padding:.85rem 1rem; margin:.75rem 0; font-size:.91rem; }
+  .obs { background:var(--lysgul); border-left:4px solid #d97706; border-radius:6px; padding:.85rem 1rem; margin:.75rem 0; font-size:.91rem; }
+  .avvik { display:block; margin:.35rem 0 .6rem; padding:.4rem .65rem; border-left:4px solid #ea580c; background:#fff7ed; font-size:.86rem; border-radius:4px; }
+  .avvik::before { content:"Avvik fra EQS"; display:inline-block; background:#ea580c; color:#fff; font-size:.66rem; font-weight:700; padding:0 .4rem; border-radius:.5rem; margin-right:.4rem; vertical-align:1px; }
+  .fotnote { font-size:.8rem; color:#64748b; margin:.3rem 0 .8rem; }
+  .kt { display:inline-block; background:#eef2f7; color:#475569; border-radius:4px; font-size:.68rem; font-weight:600; padding:0 .4rem; margin-left:.15rem; white-space:nowrap; vertical-align:1px; }
+  .kt.bts { background:#dbeafe; color:#1e40af; }
+  .kt.ers { background:#ccfbf1; color:#0f766e; }
+  .kt.hdir { background:#dcfce7; color:#166534; }
+  .kt.aci { background:#ffedd5; color:#9a3412; }
+  .kt.forslag { background:#ede9fe; color:#5b21b6; }
+  .faner { display:flex; flex-wrap:wrap; gap:.35rem; margin:1.2rem 0 .5rem; position:sticky; top:0; background:#f8fafc; padding:.5rem 0; z-index:5; border-bottom:1px solid var(--kant); }
+  .faner button { font:inherit; font-size:.85rem; border:1px solid var(--kant); background:#fff; color:var(--blå); border-radius:999px; padding:.35rem .85rem; cursor:pointer; }
+  .faner button[aria-selected="true"] { background:var(--mellomblå); border-color:var(--mellomblå); color:#fff; font-weight:600; }
+  .tabell-wrap { overflow-x:auto; margin:.5rem 0; }
+  table { border-collapse:collapse; width:100%; background:#fff; font-size:.86rem; }
+  th, td { border:1px solid var(--kant); padding:.45rem .6rem; text-align:left; vertical-align:top; }
+  th { background:var(--blå); color:#fff; font-weight:600; }
+  .to-kol { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1rem; }
+  .kort { background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.8rem 1rem; }
+  .kort h3 { margin-top:0; }
+  ol.flyt { list-style:none; padding:0; counter-reset:f; }
+  ol.flyt li { counter-increment:f; background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.65rem .9rem .65rem 2.8rem; position:relative; margin:.45rem 0; }
+  ol.flyt li::before { content:counter(f); position:absolute; left:.8rem; top:.6rem; background:var(--mellomblå); color:#fff; width:1.5rem; height:1.5rem; border-radius:50%; text-align:center; font-weight:700; font-size:.85rem; line-height:1.5rem; }
+  .kildebar { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.55rem .75rem; margin:.8rem 0 1rem; font-size:.84rem; }
+  .kb-tit { font-weight:700; color:var(--blå); }
+  /* flytskjema */
+  .fs-start { background:var(--blå); color:#fff; text-align:center; border-radius:10px; padding:.7rem 1rem; font-weight:700; font-size:1.05rem; max-width:560px; margin:0 auto; }
+  .fs-start span { display:block; font-weight:400; font-size:.82rem; opacity:.85; }
+  .fs-pil { text-align:center; color:#94a3b8; font-size:1.3rem; line-height:1.4; }
+  .fs-rad { display:grid; grid-template-columns:repeat(3,1fr); gap:.7rem; align-items:stretch; }
+  .fs-rad.fire { grid-template-columns:repeat(4,1fr); }
+  a.fs-boks, div.fs-boks { display:block; background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.55rem .7rem; text-decoration:none; color:var(--grå); font-size:.84rem; line-height:1.35; box-shadow:0 1px 2px rgba(0,0,0,.05); }
+  a.fs-boks:hover { box-shadow:0 3px 10px rgba(0,0,0,.15); }
+  .fs-boks strong { display:block; color:#111827; font-size:.9rem; margin-bottom:.15rem; }
+  .fs-rod { border:2px solid #dc2626 !important; background:#fef2f2 !important; }
+  .fs-gul { border:2px solid #d97706 !important; background:#fffbeb !important; }
+  .fs-gronn { border:2px solid #16a34a !important; background:#f0fdf4 !important; }
+  .fs-bla { border:2px solid var(--mellomblå) !important; background:#eff6ff !important; }
+  .fs-del { font-weight:800; color:var(--blå); margin:1.4rem 0 .5rem; font-size:1rem; }
+  footer { background:var(--blå); color:rgba(255,255,255,.78); text-align:center; padding:1.4rem; font-size:.82rem; }
+  footer a { color:#fff; }
+  @media (max-width:820px) { .fs-rad, .fs-rad.fire { grid-template-columns:1fr; } }
+  @media (max-width:600px) { header h1 { font-size:1.45rem; } .faner button { font-size:.78rem; padding:.3rem .6rem; } }
+  @media print { .faner, .gn { display:none; } .fane[hidden] { display:block !important; } }
+</style>
+</head>
+<body>
+
+<nav class="gn" aria-label="Fagressurser"><style>
+.gn{background:#0f2535;font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14px;line-height:1}
+.gn ul{list-style:none;margin:0 auto;padding:0 12px;max-width:1180px;display:flex;flex-wrap:wrap;align-items:stretch;gap:0}
+.gn li{margin:0;display:flex;align-items:stretch}
+.gn a{display:flex;align-items:center;padding:9px 13px;color:#9bb8cc;text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+.gn a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.gn a[aria-current="page"]{color:#fff;font-weight:700;border-bottom-color:#7fb6dd;background:rgba(255,255,255,.04)}
+@media print{.gn{display:none}}
+</style><ul><li><a href="https://holeira.github.io/Fagressurser/">Fagressurser</a></li><li><a href="https://holeira.github.io/Lungekreft/">Lungekreft</a></li><li><a href="https://holeira.github.io/Lungeinfeksjoner/">Lungeinfeksjoner</a></li><li><a href="https://holeira.github.io/ILD/">ILD</a></li><li><a href="https://holeira.github.io/Lungeemboli/">Lungeemboli</a></li><li><a href="https://holeira.github.io/Pleura/" aria-current="page">Pleura</a></li></ul></nav>
+
+<header>
+  <h1>Pleurale sykdommer og prosedyrer</h1>
+  <p class="ki-varsel" role="note">⚠ Laget med hjelp av KI. Vurder kvaliteten og påliteligheten til innholdet før du bruker det. Kontroller ved å sjekke kildene.</p>
+  <p class="sub">Pleuravæske, pleurainfeksjon og empyem, malign pleuravæske, pneumothorax og thoraxdren. Bygger på St. Olavs EQS og viser hvor nyere retningslinjer anbefaler noe annet.</p>
+  <div class="badges">
+    <span class="badge">Lungemedisinsk avdeling, St. Olavs hospital</span>
+    <span class="badge">BTS 2023 · ERS 2026 · Hdir antibiotika</span>
+    <span class="badge">Basert på EQS 38287, 38361 og 5328</span>
+    <span class="badge">Oppdatert des 2026</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="obs"><strong>Slik leser du siden.</strong> Hvert utsagn er merket med kilden: <span class="kt">EQS 38287</span> <span class="kt">EQS 38361</span> <span class="kt">EQS 5328</span> er gjeldende prosedyrer på St. Olavs hospital. <span class="kt bts">BTS 2023</span> er British Thoracic Society sin retningslinje og <span class="kt bts">BTS CS</span> deres Clinical Statement om pleurale prosedyrer. <span class="kt ers">ERS 2026</span> er ERS sitt statement om ultralydveiledede inngrep. <span class="kt hdir">Hdir</span> er den nasjonale antibiotikaretningslinjen for sykehus. <span class="kt aci">ACI</span> er den australske konsensusretningslinjen for pleuradren. <span class="kt forslag">Forslag</span> er forslag til revisjon uten direkte kildestøtte. Oransje bokser merket <strong style="background:#ea580c;color:#fff;font-size:.72rem;padding:0 .4rem;border-radius:.5rem">Avvik fra EQS</strong> viser hvor EQS avviker fra nyere kilder. Disse er ikke innført i EQS ennå. Siden er et oppslagsverk og erstatter ikke EQS.</div>
+
+  <div class="kildebar">
+    <span class="kb-tit">Kilder:</span>
+    <span class="kt">EQS 38287 (2019)</span><span class="kt">EQS 38361 (2026)</span><span class="kt">EQS 5328 (2019)</span>
+    <a class="kt bts" href="https://www.brit-thoracic.org.uk/quality-improvement/guidelines/pleural-disease/">BTS 2023</a>
+    <a class="kt ers" href="https://doi.org/10.1183/13993003.01902-2025">ERS 2026</a>
+    <a class="kt hdir" href="https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-sykehus/luftveisinfeksjoner-nedre/empyem">Hdir empyem</a>
+    <a class="kt aci" href="https://aci.health.nsw.gov.au/networks/respiratory/resources/pleural-drains-in-adults">ACI</a>
+  </div>
+
+  <nav class="faner" role="tablist" aria-label="Kapitler">
+    <button role="tab" data-fane="flytskjema" aria-selected="true">Flytskjema</button>
+    <button role="tab" data-fane="utredning">Pleuravæske: utredning</button>
+    <button role="tab" data-fane="infeksjon">Pleurainfeksjon og empyem</button>
+    <button role="tab" data-fane="antibiotika">Antibiotika</button>
+    <button role="tab" data-fane="malign">Malign pleuravæske</button>
+    <button role="tab" data-fane="pneumothorax">Pneumothorax</button>
+    <button role="tab" data-fane="dren">Thoraxdren: før og innleggelse</button>
+    <button role="tab" data-fane="stell">Drenasje og stell</button>
+    <button role="tab" data-fane="fjerning">Fjerning</button>
+    <button role="tab" data-fane="regler">Ti regler</button>
+    <button role="tab" data-fane="kilder">Kilder og avvik</button>
+  </nav>
+
+  <!-- FLYTSKJEMA -->
+  <section class="fane" id="flytskjema" aria-label="Flytskjema">
+    <h2 class="seksjonstit">Flytskjema: pleuravæske og mistenkt pleurainfeksjon</h2>
+    <p class="fotnote" style="margin-top:-.5rem">Bygget etter BTS 2023 (figur for pleurainfeksjon) og EQS 38287. Klikk på en boks for detaljer.</p>
+
+    <div class="fs-start">Ensidig pleuravæske <span>røntgen thorax, ultralyd thorax, anamnese og medikamenter</span></div>
+    <div class="fs-pil">↓</div>
+    <div class="fs-rad">
+      <a class="fs-boks fs-gronn" href="#utredning" data-gaa="utredning"><strong>Åpenbar transudatårsak</strong>Bilateral væske ved kjent hjertesvikt, lever- eller nyresvikt og effektiv behandling: ingen tapping. <span class="kt">EQS 38287</span></a>
+      <a class="fs-boks fs-bla" href="#utredning" data-gaa="utredning"><strong>Uavklart årsak</strong>UL-veiledet diagnostisk tapping. Cytologi 25–50 ml, biokjemi, mikrobiologi. <span class="kt bts">BTS 2023</span></a>
+      <a class="fs-boks fs-rod" href="#infeksjon" data-gaa="infeksjon"><strong>Pneumoni eller sepsis</strong>Vurder parapneumonisk effusjon hos alle. Tapp alle med væske &gt; 1 cm. <span class="kt">EQS 38287</span></a>
+    </div>
+
+    <p class="fs-del">Mistenkt pleurainfeksjon: diagnostisk tapping</p>
+    <div class="fs-rad fire">
+      <a class="fs-boks fs-rod" href="#infeksjon" data-gaa="infeksjon"><strong>Puss</strong>Legg dren (≤ 14F). pH trengs ikke. <span class="kt bts">BTS 2023</span></a>
+      <a class="fs-boks fs-rod" href="#infeksjon" data-gaa="infeksjon"><strong>pH ≤ 7,2</strong>Høy risiko. Legg dren hvis UL viser trygt volum. <span class="kt bts">BTS 2023</span></a>
+      <a class="fs-boks fs-gul" href="#infeksjon" data-gaa="infeksjon"><strong>pH 7,2–7,4</strong>Mål LD. Vurder dren ved LD &gt; 900 IU/L, særlig ved feber, stort volum, glukose ≤ 4,0, kontrastoppladning eller septa. <span class="kt bts">BTS 2023</span></a>
+      <a class="fs-boks fs-gronn" href="#infeksjon" data-gaa="infeksjon"><strong>pH ≥ 7,4</strong>Lav risiko. Ingen umiddelbar dren. Antibiotika, ny vurdering og ny tapping ved manglende bedring. <span class="kt bts">BTS 2023</span></a>
+    </div>
+    <p class="fotnote">Uten pH tilgjengelig: glukose &lt; 3,3 mmol/L tyder på komplisert parapneumonisk effusjon <span class="kt bts">BTS 2023</span>. Fra EQS 38287 avviker terskelen <em>pH &lt; 7,2</em> og <em>glukose &lt; 3,4</em> litt.</p>
+
+    <div class="fs-pil">↓</div>
+    <div class="fs-rad">
+      <a class="fs-boks" href="#antibiotika" data-gaa="antibiotika"><strong>Antibiotika</strong>Cefotaksim 2 g x 3 iv + metronidazol 400 mg x 3. Totalt 21 døgn. <span class="kt hdir">Hdir</span></a>
+      <a class="fs-boks" href="#infeksjon" data-gaa="infeksjon"><strong>Drenasjen stopper, rest av væske</strong>tPA 10 mg + DNase 5 mg x 2 i 3 døgn. <span class="kt bts">BTS 2023</span></a>
+      <a class="fs-boks" href="#infeksjon" data-gaa="infeksjon"><strong>Svikt eller sekvele</strong>Drøft med thoraxkirurg. VATS foretrekkes. <span class="kt">EQS 38287</span> <span class="kt bts">BTS 2023</span></a>
+    </div>
+
+    <p class="fs-del">Malign pleuravæske</p>
+    <div class="fs-rad">
+      <a class="fs-boks fs-gronn" href="#malign" data-gaa="malign"><strong>Asymptomatisk, kjent kreft</strong>Observasjon. <span class="kt">EQS 38287</span></a>
+      <a class="fs-boks fs-bla" href="#malign" data-gaa="malign"><strong>Symptomatisk, lungen ekspanderer</strong>Tilby valget mellom IPC og talkpleurodese. <span class="kt bts">BTS 2023</span></a>
+      <a class="fs-boks fs-gul" href="#malign" data-gaa="malign"><strong>Ikke-ekspanderbar lunge</strong>IPC er hovedvalget. Pasientens valg. <span class="kt bts">BTS 2023</span></a>
+    </div>
+  </section>
+
+  <!-- UTREDNING -->
+  <section class="fane" id="utredning" aria-label="Pleuravæske: utredning" hidden>
+    <h2 class="seksjonstit">Pleuravæske: vurdering og prøvetaking</h2>
+
+    <h3>Vurdering</h3>
+    <ul>
+      <li>Klinikk: hjertesvikt, hypoalbuminemi, dialyse, iatrogen skade, asbesteksponering. Gå gjennom medikamentlisten. <span class="kt">EQS 38287</span></li>
+      <li>Et godt røntgenbilde (PA) bør foreligge. Ultralyd er førstevalg og viser septa bedre enn CT. CT kartlegger lokulamenter og utbredelse. <span class="kt">EQS 38287</span></li>
+      <li>Bildefunn skal tolkes sammen med klinikk og væskeanalyser. <span class="kt bts">BTS 2023</span></li>
+      <li>Serum NT-proBNP kan støtte hjertesvikt som årsak. Pleural NT-proBNP gir ikke mer og skal ikke rekvireres rutinemessig. <span class="kt bts">BTS 2023</span></li>
+      <li>Serummarkører skal ikke brukes alene, fordi flere tilstander kan foreligge samtidig. <span class="kt bts">BTS 2023</span></li>
+    </ul>
+
+    <h3>Når skal det tappes</h3>
+    <ul>
+      <li>Bør gjøres når årsaken ikke er åpenbar, når behandling ikke virker, og ved alle mistenkte parapneumoniske effusjoner &gt; 1 cm. <span class="kt">EQS 38287</span></li>
+      <li>Bør ikke gjøres ved bilateral væske med åpenbar årsak og effektiv behandling. <span class="kt">EQS 38287</span></li>
+      <li><strong>Tapping skal alltid være bildeveiledet</strong>, med ultralyd i samme stilling som inngrepet. <span class="kt">EQS 38287</span> <span class="kt bts">BTS 2023 (sterk)</span></li>
+      <li>Sanntids-UL gir høyere suksess og færre pneumothorax enn markering, og foretrekkes særlig ved små effusjoner. <span class="kt ers">ERS 2026</span></li>
+      <li>Prøver tas ved egen tapping eller ved drensinnleggelse. Prøver fra inneliggende dren er upålitelige. Ved flere lokulamenter kan innholdet variere. <span class="kt">EQS 38287</span></li>
+    </ul>
+
+    <h3>Analyser</h3>
+    <div class="tabell-wrap"><table>
+      <tr><th>Analyse</th><th>Volum og glass</th><th>Kommentar</th></tr>
+      <tr><td>Total protein, LD, glukose</td><td>10 ml</td><td>Ved Lights kriterier tas også protein og LD i serum. <span class="kt">EQS 38287</span></td></tr>
+      <tr><td>Cytologi</td><td><strong>25–50 ml</strong></td><td>Direkte utstryk og celleblokk. Send mindre volum hvis det er alt du har. Er en liten prøve negativ, send mer, unntatt ved mistanke om mesoteliom. <span class="kt bts">BTS 2023</span><span class="avvik">EQS 38287 sier 25 ml. BTS anbefaler 25–50 ml (sterk anbefaling).</span></td></tr>
+      <tr><td>Dyrkning og mikroskopi</td><td>Sterilt glass + aerob og anaerob blodkulturflaske, 5–10 ml i hver</td><td>Ved lite volum: prioriter 2–5 ml på blodkulturflasker fremfor sterilt glass. <span class="kt">EQS 38287</span> <span class="kt bts">BTS 2023</span></td></tr>
+      <tr><td>pH</td><td>Lufttom blodgassprøyte, analyse innen 30 min</td><td>Ved mistanke om pleurainfeksjon, ikke ved puss. Lokalanestesi og heparin senker pH, oksygen og forsinkelse øker pH. Tøm sprøyten helt for heparin. <span class="kt">EQS 38287</span> <span class="kt bts">BTS 2023</span></td></tr>
+      <tr><td>Tuberkulose</td><td>&gt; 50 ml til dyrkning og PCR</td><td>Pleurabiopsi til histologi, dyrkning og PCR foretrekkes. <span class="kt">EQS 38287</span> <span class="kt bts">BTS 2023 (sterk)</span>. ADA kan brukes som eksklusjonstest i lavprevalensland. <span class="kt bts">BTS 2023</span></td></tr>
+      <tr><td>Triglyserider</td><td>Ved melkeaktig væske</td><td>&lt; 0,56 mmol/L utelukker chylothorax. <span class="kt">EQS 38287</span></td></tr>
+      <tr><td>ANA i pleuravæske</td><td>Ved mistanke om lupus</td><td>Kan støtte lupus-pleuritt. <span class="kt bts">BTS 2023</span></td></tr>
+    </table></div>
+    <p class="fotnote">Tumormarkører i pleuravæske skal ikke brukes for å diagnostisere malign pleuravæske. <span class="kt bts">BTS 2023</span></p>
+
+    <h3>Tolkning</h3>
+    <div class="tabell-wrap"><table>
+      <tr><th>Type</th><th>Kjennetegn</th><th>Vanlige årsaker</th></tr>
+      <tr><td>Transudat</td><td>Strågul, klar, protein &lt; 30 g/L. Hos dehydrerte eller diuretikabehandlede kan verdiene ligne eksudat.</td><td>Hjertesvikt, atelektase, leversykdom, hypoalbuminemi, iatrogen</td></tr>
+      <tr><td>Eksudat</td><td>Lys gul eller blakket, protein &gt; 30 g/L, LD &gt; 100–130. Lights kriterier ved grenseverdier.</td><td>Infeksjon, malignitet, immunologiske sykdommer, lymfatiske prosesser</td></tr>
+      <tr><td>Komplisert parapneumonisk effusjon / empyem</td><td>Puss eller blakket. pH ≤ 7,2, glukose &lt; 3,3, LD høy. Tidlig kan væsken se lys gul ut.</td><td>Pneumoni. Revmatoid effusjon og avansert malignitet kan gi samme bilde. <span class="kt bts">BTS 2023</span></td></tr>
+      <tr><td>Melkeaktig</td><td>Triglyserider</td><td>Chylothorax, kolesteroleffusjon</td></tr>
+      <tr><td>Blodtilblandet</td><td></td><td>Ofte malignitet</td></tr>
+    </table></div>
+    <p class="fotnote">Tabellen bygger på EQS 38287. Tersklene for pH og glukose er justert etter BTS 2023.</p>
+
+    <h3>Biopsi</h3>
+    <ul>
+      <li>Thorakoskopisk eller bildeveiledet (UL eller CT) pleurabiopsi etter indikasjon og lokal tilgjengelighet. <span class="kt bts">BTS 2023 (sterk)</span></li>
+      <li>Blinde pleurabiopsier skal ikke tas. <span class="kt bts">BTS 2023 (sterk)</span></li>
+      <li>Sanntids-UL-veiledet grovnålsbiopsi har diagnostisk utbytte rundt 86 % og lav komplikasjonsrate (store komplikasjoner om lag 1 %). Minst seks biopsier. <span class="kt ers">ERS 2026</span> <span class="kt bts">BTS CS</span></li>
+    </ul>
+  </section>
+
+  <!-- INFEKSJON -->
+  <section class="fane" id="infeksjon" aria-label="Pleurainfeksjon og empyem" hidden>
+    <h2 class="seksjonstit">Pleurainfeksjon, parapneumonisk effusjon og empyem</h2>
+
+    <h3>Viktige poeng</h3>
+    <ul>
+      <li>Parapneumonisk effusjon bør vurderes hos alle med pneumoni eller uforklart sepsis. Manglende respons innen få dager bør føre til vurdering av pleuravæske. <span class="kt">EQS 38287</span></li>
+      <li>Ta blodkultur. Vurder tromboseprofylakse. Følg ernæringen med lav terskel for tilskudd. <span class="kt">EQS 38287</span></li>
+      <li>RAPID-skår (urea, alder, puss, smittekilde, albumin) kan brukes for å anslå prognose og i samtale med pasienten. <span class="kt bts">BTS 2023</span><span class="avvik">Ikke omtalt i EQS 38287.</span></li>
+    </ul>
+
+    <h3>Hvem skal ha dren</h3>
+    <ol class="flyt">
+      <li><strong>Puss ved tapping:</strong> legg dren. <span class="kt bts">BTS 2023</span></li>
+      <li><strong>Ikke puss:</strong> mål pH med en gang. <span class="kt bts">BTS 2023 (sterk)</span></li>
+      <li><strong>pH ≤ 7,2:</strong> legg dren hvis ultralyd viser et volum som gjør det trygt. <span class="kt bts">BTS 2023 (sterk)</span></li>
+      <li><strong>pH 7,2–7,4:</strong> mål LD. Vurder dren ved LD &gt; 900 IU/L, særlig ved vedvarende feber, stort volum, glukose ≤ 4,0 mmol/L, kontrastoppladning på CT eller septa på UL. <span class="kt bts">BTS 2023 (sterk)</span></li>
+      <li><strong>pH ≥ 7,4:</strong> ingen umiddelbar indikasjon for dren. <span class="kt bts">BTS 2023 (sterk)</span></li>
+      <li><strong>Uten pH:</strong> glukose &lt; 3,3 mmol/L tyder på komplisert effusjon og kan brukes som beslutningsgrunnlag. <span class="kt bts">BTS 2023 (sterk)</span></li>
+      <li><strong>Ikke dren ved første tapping:</strong> vurder jevnlig og tapp på nytt for ikke å overse komplisert effusjon. <span class="kt bts">BTS 2023</span></li>
+    </ol>
+    <div class="avvik">EQS 38287 sier at empyem og parapneumonisk effusjon med pH &lt; 7,2 skal dreneres hvis &gt; 1 cm. BTS 2023 har en trinnvis algoritme med LD i gråsonen pH 7,2–7,4.</div>
+
+    <h3>Drenasje</h3>
+    <ul>
+      <li>Empyem skal som hovedregel dreneres. <span class="kt">EQS 38287</span> <span class="kt hdir">Hdir</span></li>
+      <li>Drensstørrelse <strong>≤ 14F</strong> (EQS: 10–14F). <span class="kt">EQS 38287</span> <span class="kt bts">BTS 2023</span> <span class="kt ers">ERS 2026</span></li>
+      <li>Tidlig VATS eller medisinsk thorakoskopi skal ikke velges fremfor dren som første behandling. <span class="kt bts">BTS 2023</span></li>
+      <li>Skylling: se fanen <a href="#stell" data-gaa="stell">Drenasje og stell</a>.</li>
+    </ul>
+    <div class="avvik">EQS 38361 (thoraxdren) sier «&gt; 14F ved mistanke om empyem». Dette er i strid med EQS 38287 og BTS 2023. Større dren er bare aktuelt når pleurodese er planlagt.</div>
+
+    <h3>Intrapleural behandling</h3>
+    <ul>
+      <li><strong>tPA + DNase</strong> bør vurderes når drenasjen har stoppet og det er en resterende samling. <span class="kt bts">BTS 2023</span></li>
+      <li>Dose: tPA 10 mg x 2 + DNase 5 mg x 2 daglig i 3 døgn. tPA 5 mg x 2 kan være like effektivt og kan brukes ved økt blødningsrisiko, for eksempel ved antikoagulasjon som ikke kan stoppes. <span class="kt bts">BTS 2023</span></li>
+      <li>Ta samtykke på grunn av blødningsrisiko. <span class="kt bts">BTS 2023</span></li>
+      <li>tPA eller DNase alene skal ikke brukes. Streptokinase skal ikke brukes. <span class="kt bts">BTS 2023</span></li>
+      <li>Saltvannsskylling kan vurderes når tPA/DNase eller kirurgi ikke passer. <span class="kt bts">BTS 2023</span></li>
+      <li>Praktisk gjennomføring: se lokal prosedyre «Lungemedisin – Fibrinolyse – fremgangsmåte». <span class="kt">EQS 38287</span></li>
+    </ul>
+    <div class="avvik">EQS 38287 anbefaler fibrinolyse «ved langtrukkent forløp, store eller flere lokulamenter». BTS 2023 knytter indikasjonen til at drenasjen har stoppet med resterende samling, og krever kombinasjonen tPA + DNase. Fibrinolyseprosedyren bør kontrolleres.</div>
+
+    <h3>Kirurgi</h3>
+    <ul>
+      <li>Ved fare for betydelig sekvele eller manglende effekt drøftes pasienten med thoraxkirurg. <span class="kt">EQS 38287</span></li>
+      <li>VATS foretrekkes fremfor torakotomi. Omfanget tilpasses pasient og stadium. Dekortikasjon vurderes individuelt ved fanget lunge. <span class="kt bts">BTS 2023</span></li>
+    </ul>
+
+    <h3>Oppfølging</h3>
+    <ul>
+      <li>Alle med empyem bør kontrolleres poliklinisk innen 4 uker. <span class="kt">EQS 38287</span></li>
+      <li>CT-kontroll bør vurderes for å utelukke okkult malignitet ved vedvarende symptomer eller andre bekymringsfulle funn. PET-CT skal ikke brukes ved pleurainfeksjon. <span class="kt bts">BTS 2023</span></li>
+    </ul>
+  </section>
+
+  <!-- ANTIBIOTIKA -->
+  <section class="fane" id="antibiotika" aria-label="Antibiotika" hidden>
+    <h2 class="seksjonstit">Antibiotika ved empyem og komplisert parapneumonisk effusjon</h2>
+    <div class="info">Følg <a href="https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-sykehus/luftveisinfeksjoner-nedre/empyem">Nasjonal faglig retningslinje for antibiotikabruk i sykehus, kapittel Empyem</a> (siste faglige endring 8. november 2023, lest 21. desember 2026). Sterk anbefaling. Empyem og komplisert parapneumonisk effusjon skal alltid dreneres. <span class="kt hdir">Hdir</span></div>
+
+    <div class="tabell-wrap"><table>
+      <tr><th>Situasjon</th><th>Regime</th><th>Kilde</th></tr>
+      <tr><td><strong>Standard, empirisk</strong></td><td>Cefotaksim iv 2 g x 3<br>+ metronidazol po 400 mg x 3</td><td><span class="kt hdir">Hdir</span> <span class="kt">EQS 38287</span></td></tr>
+      <tr><td><strong>Straksallergi mot penicillin</strong></td><td>Klindamycin iv 600 mg x 3<br>+ ciprofloksacin iv 400 mg x 3</td><td><span class="kt hdir">Hdir</span><span class="avvik">EQS 38287 har klindamycin 300–600 mg x 3 alene, som ikke dekker gramnegative stavbakterier.</span></td></tr>
+      <tr><td><strong>Peroral overgang</strong> ved god klinisk respons</td><td>Amoksicillin/klavulansyre 500/125 mg x 3</td><td><span class="kt hdir">Hdir</span><span class="avvik">EQS 38287 nevner trimetoprim-sulfa, amoksicillin eller ciprofloksacin.</span></td></tr>
+      <tr><td><strong>Peroral overgang ved penicillinallergi</strong></td><td>Sulfametoksazol/trimetoprim 800/160 mg x 2<br>+ metronidazol 400 mg x 3</td><td><span class="kt hdir">Hdir</span></td></tr>
+      <tr><td><strong>Varighet</strong></td><td><strong>21 døgn</strong> ved ukomplisert forløp, inkludert peroral behandling. Forlenges ved særlig alvorlig infeksjon eller langsom respons.</td><td><span class="kt hdir">Hdir</span><span class="avvik">EQS 38287 sier 4–6 uker, med overgang til peroral behandling etter 2–4 uker.</span></td></tr>
+    </table></div>
+
+    <h3>Målrettet behandling</h3>
+    <p>Ved kjent agens gis målrettet behandling etter mikrobiologisk svar. <span class="kt hdir">Hdir</span> Tabellen under er lokal støtte fra EQS 38287 (regime 2018).</p>
+    <div class="tabell-wrap"><table>
+      <tr><th>Agens</th><th>Intravenøst</th><th>Peroralt</th></tr>
+      <tr><td>Pneumokokker og streptokokker</td><td>Benzylpenicillin 1,2 g x 4</td><td></td></tr>
+      <tr><td><em>Staphylococcus aureus</em></td><td>Kloksacillin 2 g x 4</td><td>Dikloksacillin</td></tr>
+      <tr><td>Gramnegative stavbakterier</td><td>Cefotaksim 2 g x 3 eller ciprofloksacin 400–600 mg x 2</td><td>Ciprofloksacin 500–750 mg x 2</td></tr>
+      <tr><td>Anaerober</td><td>Klindamycin 600 mg x 2 (EQS) eller metronidazol 500 mg x 3 iv</td><td>Metronidazol 400 mg x 3</td></tr>
+    </table></div>
+    <p class="fotnote">Kilde: EQS 38287. Dosene bør kontrolleres mot de agensspesifikke kapitlene i Hdir-retningslinjen ved revisjon. <span class="kt forslag">Forslag</span></p>
+
+    <h3>Praktisk</h3>
+    <ul>
+      <li>Empirisk dekning bør dekke <em>S. pneumoniae</em>, orale streptokokker, anaerober og <em>S. aureus</em>. Enterobacterales forekommer særlig ved underliggende sykdom og sykehuservervet infeksjon. <span class="kt hdir">Hdir</span></li>
+      <li>Gi anaerob dekning også ved negativ dyrkning, fordi dyrkning har lav sensitivitet. <span class="kt">EQS 38287</span></li>
+      <li>Aminoglykosider inaktiveres i empyem. Antibiotika i dren anbefales ikke. <span class="kt">EQS 38287</span></li>
+      <li>Nedsatt nyrefunksjon: cefotaksim, ciprofloksacin, amoksicillin og trimetoprim må dosejusteres. Metronidazol og klindamycin doseres som normalt. <span class="kt hdir">Hdir</span></li>
+      <li>Ikke-straksallergiske reaksjoner på penicillin er ikke kontraindikasjon mot cefalosporiner. <span class="kt hdir">Hdir</span></li>
+    </ul>
+  </section>
+
+  <!-- MALIGN -->
+  <section class="fane" id="malign" aria-label="Malign pleuravæske" hidden>
+    <h2 class="seksjonstit">Malign pleuravæske</h2>
+    <p>Vanligste årsaker er lungekreft og brystkreft. <span class="kt">EQS 38287</span></p>
+
+    <h3>Diagnostikk</h3>
+    <ul>
+      <li>Pleuravæskecytologi er første test. En negativ cytologi skal føre til videre utredning. <span class="kt bts">BTS 2023</span></li>
+      <li>Ultralyd kan støtte diagnosen. CT kan støtte diagnosen når biopsi ikke er mulig, men en negativ CT utelukker ikke malignitet. <span class="kt bts">BTS 2023</span></li>
+      <li>PET-CT kan vurderes ved mistenkelige funn og negativ histologi, eller når biopsi ikke er mulig. <span class="kt bts">BTS 2023</span></li>
+    </ul>
+
+    <h3>Behandling</h3>
+    <ul>
+      <li>Asymptomatisk pasient med kjent krefttype: observasjon. <span class="kt">EQS 38287</span></li>
+      <li>Definitiv pleural behandling skal ikke utsettes til etter systemisk kreftbehandling. <span class="kt bts">BTS 2023</span></li>
+      <li>Talkpleurodese (eller annen metode) anbefales fremfor gjentatt tapping, særlig ved bedre prognose. <span class="kt bts">BTS 2023</span><span class="avvik">EQS 38287 sier «Repetert aspirasjon anbefales ikke ved forventet levetid &lt; 1 mnd». Formuleringen bør kontrolleres: BTS 2010 anbefalte gjentatt tapping nettopp ved kort forventet levetid.</span></li>
+      <li><strong>Uten kjent ikke-ekspanderbar lunge: tilby valget mellom IPC og pleurodese</strong> som førstelinje. Fordeler og ulemper drøftes med pasienten. <span class="kt bts">BTS 2023</span></li>
+      <li>Talk som slurry via dren eller poudrage ved thorakoskopi. Tas biopsier ved thorakoskopi, gjøres poudrage i samme inngrep hvis pleurodese er aktuelt. <span class="kt bts">BTS 2023</span></li>
+      <li>Ikke-ekspanderbar lunge: valget baseres på pasientens ønske. IPC er hovedalternativet. Dekortikasjon kan bedre pleurodese hos utvalgte. <span class="kt bts">BTS 2023</span></li>
+    </ul>
+    <div class="avvik">EQS 38287 anbefaler dren 10–14F fulgt av pleurodese, og sier at IPC (PleurX) «kan vurderes». BTS 2023 likestiller IPC og pleurodese som førstelinje.</div>
+
+    <h3>Pleurodese via dren</h3>
+    <ul>
+      <li>Se lokal prosedyre «Lungemedisin – Kjemisk pleurodese – fremgangsmåte». <span class="kt">EQS 38287</span></li>
+      <li>Drensstørrelse: minst 12F, helst større (for eksempel 14–18F), fordi små dren lett tettes av talk. <span class="kt bts">BTS CS</span> <span class="kt ers">ERS 2026</span></li>
+      <li>Standard talkdose er 3–4 g. <span class="kt bts">BTS CS</span></li>
+      <li>Gi god smertelindring før og etter. Sug er vanligvis ikke nødvendig. Rotasjon av pasienten er ikke nødvendig. <span class="kt">EQS 38287</span></li>
+      <li>Dren fjernes 24–48 timer etter pleurodese hvis væskemengden er under 250 ml/døgn og røntgen viser ekspandert lunge. <span class="kt">EQS 38287</span> <span class="kt bts">BTS CS</span></li>
+    </ul>
+    <div class="avvik">EQS 38287 sier 10–14F ved pleurodese. BTS CS og ERS 2026 anbefaler større dren når pleurodese er målet.</div>
+
+    <h3>Langtidskateter (IPC)</h3>
+    <ul>
+      <li>Daglig drenasje gir oftere autopleurodese og tidligere fjerning. Pasienten kan velge sjeldnere drenasje styrt av symptomer. <span class="kt bts">BTS 2023</span></li>
+      <li>Vurder fjerning når det drenerer under 50 ml tre ganger på rad og det ikke er betydelig restvæske. <span class="kt bts">BTS CS</span></li>
+      <li>IPC er ikke kontraindikasjon mot kjemoterapi. <span class="kt bts">BTS CS</span></li>
+      <li>Henvis til hjemmesykepleien ved utskrivning. Tenk på psykologiske sider og kroppsbilde. <span class="kt bts">BTS 2023</span></li>
+      <li>Ved infeksjon, mistanke om brudd på kateteret, lokulamenter eller tett kateter med dyspné: tilbake til lungeavdelingen. <span class="kt bts">BTS 2023</span></li>
+    </ul>
+  </section>
+
+  <!-- PNEUMOTHORAX -->
+  <section class="fane" id="pneumothorax" aria-label="Pneumothorax" hidden>
+    <h2 class="seksjonstit">Spontan pneumothorax</h2>
+    <div class="obs">Avdelingen har egen EQS for pneumothorax («Lungemedisin – Pneumothorax – korrekt vurdering og drensinnleggelse»). Den er ikke gjennomgått her. Punktene under er hentet fra BTS 2023 og EQS 38361.</div>
+    <ul>
+      <li>Konservativ behandling kan vurderes ved primær spontan pneumothorax uten betydelige plager, <strong>uansett størrelse</strong>. <span class="kt bts">BTS 2023</span></li>
+      <li>Ambulant behandling (ventildren) bør vurderes ved primær spontan pneumothorax hos pasienter med god støtte, der kompetanse og oppfølging finnes. <span class="kt bts">BTS 2023</span></li>
+      <li>Ellers nålaspirasjon eller dren. <span class="kt bts">BTS 2023</span></li>
+      <li>Kjemisk pleurodese kan vurderes ved sekundær spontan pneumothorax for å hindre residiv, også ved første episode hos pasienter som ble svært dårlige. <span class="kt bts">BTS 2023</span></li>
+      <li>Kirurgi ved første episode kan vurderes når residivforebygging er viktig (trykkpneumothorax, risikoyrker). Elektiv kirurgi bør vurderes ved andre ipsilaterale eller første kontralaterale episode. <span class="kt bts">BTS 2023</span></li>
+      <li>Vedvarende luftlekkasje hos pasient som ikke tåler kirurgi: autolog blodpleurodese eller endobronkial ventil. <span class="kt bts">BTS 2023</span></li>
+      <li>Alle får råd om aktivitet ved utskrivning. <span class="kt bts">BTS 2023</span></li>
+    </ul>
+    <h3>Dren ved pneumothorax</h3>
+    <ul>
+      <li>Små dren drenerer like godt som store. Bruk lange nok dren. Tykkere dren ved trykkpneumothorax, stor luftlekkasje eller respiratorbehandling. <span class="kt">EQS 38361</span> <span class="kt bts">BTS CS</span></li>
+      <li>Ultralyd trengs vanligvis ikke, men er nyttig ved lokulert pneumothorax eller fastvokst lunge. <span class="kt bts">BTS CS</span></li>
+      <li>Ikke sug rutinemessig. Vurder sug ved manglende reekspansjon etter 48 timer. <span class="kt">EQS 38361</span> <span class="kt bts">BTS CS</span></li>
+      <li>Ikke klem et boblende dren. Ikke steng dren under transport. <span class="kt">EQS 38361</span> <span class="kt bts">BTS CS</span></li>
+      <li>Skylles som hovedregel ikke. <span class="kt">EQS 38361</span> <span class="kt aci">ACI</span></li>
+    </ul>
+  </section>
+
+  <!-- DREN FØR OG INNLEGGELSE -->
+  <section class="fane" id="dren" aria-label="Thoraxdren: før og innleggelse" hidden>
+    <h2 class="seksjonstit">Thoraxdren: forberedelse og innleggelse</h2>
+
+    <h3>Hvor og når</h3>
+    <ul>
+      <li>Dren legges så langt mulig på bronkoskopistuen på Lungemedisinsk poliklinikk på dagtid. Pasienten stabiliseres og lindres frem til da. <span class="kt">EQS 38361</span> <span class="kt bts">BTS CS</span></li>
+      <li>Lunge bakvakt konsulteres før dren på ubekvem tid. På vakttid brukes Akutt operasjon. <span class="kt">EQS 38361</span></li>
+      <li>Radiolog kan legge UL-veiledet pigtail opptil 8–10F, men gjør vanligvis ikke avansert prøvetaking. CT-veiledet og tykkere dren legges av intervensjonsradiolog. Akutte eller store dren: kirurgisk eller thoraxkirurgisk vakt. <span class="kt">EQS 38361</span></li>
+    </ul>
+
+    <h3>Forberedelse</h3>
+    <ul>
+      <li>Informert samtykke dokumenteres. Gi skriftlig informasjon ved planlagte inngrep. <span class="kt bts">BTS CS</span><span class="avvik">EQS 38361 sier «god informasjon» uten krav om dokumentert samtykke.</span></li>
+      <li><strong>Sikkerhetssjekkliste før og etter</strong> (side, pasient, samtykke, bilder, allergi, blødningsrisiko, markering). Sjekkliste reduserte komplikasjoner fra 8,3 % til 1,5 %. <span class="kt bts">BTS CS</span> <span class="kt ers">ERS 2026</span><span class="avvik">Sjekkliste er ikke nevnt i EQS 38361.</span></li>
+      <li>Hb, INR og trombocytter skal foreligge, unntatt ved øyeblikkelig hjelp. <span class="kt">EQS 38361</span></li>
+      <li>Premedikasjon: morfin 10 mg peroralt 1 time før, eller morfin 2,5 mg iv rett før. <span class="kt">EQS 38361</span></li>
+      <li>Lokalanestesi: lidokain 1 % inntil 3 mg/kg (maks 250 mg = 25 ml). Med adrenalin inntil 7 mg/kg (maks 500 mg). Fortynnet løsning gir bedre spredning. <span class="kt bts">BTS CS</span><span class="avvik">Maksdose lokalanestesi står ikke i EQS 38361.</span></li>
+    </ul>
+
+    <h3>Blødningsrisiko og antitrombotika</h3>
+    <p>Dren bør i hovedsak unngås ved INR &gt; 1,5 og trombocytter &lt; 50. Ved høy tromboserisiko konfereres aktuell spesialist. <span class="kt">EQS 38361</span> Ved ukorrigert blødningsrisiko gjøres inngrep bare i akutte situasjoner, etter samtale om risiko. <span class="kt ers">ERS 2026</span></p>
+    <div class="tabell-wrap"><table>
+      <tr><th>Legemiddel</th><th>Pause før</th><th>Gjenoppta</th></tr>
+      <tr><td>Warfarin</td><td>5 dager, INR ≤ 1,5</td><td>1 dag etter lavrisiko, 2–3 dager etter høyrisiko <span class="kt">EQS 38361</span></td></tr>
+      <tr><td>DOAK</td><td>24–48 timer (dabigatran etter kreatininclearance)</td><td>1 dag etter lavrisiko, 2–3 dager etter høyrisiko. Vurder profylaktisk LMWH ved høy VTE-risiko før DOAK gjenopptas. <span class="kt bts">BTS CS</span></td></tr>
+      <tr><td>Klopidogrel</td><td>5 dager</td><td><span class="kt">EQS 38361</span> <span class="kt bts">BTS CS</span></td></tr>
+      <tr><td>Prasugrel</td><td>5 dager</td><td><span class="kt bts">BTS CS</span></td></tr>
+      <tr><td>Tikagrelor</td><td>7 dager</td><td><span class="kt bts">BTS CS</span></td></tr>
+      <tr><td>Dipyridamol</td><td>24 timer ved høy blødningsrisiko</td><td><span class="kt">EQS 38361</span></td></tr>
+      <tr><td>ASA, profylaktisk heparin</td><td>Kan fortsette</td><td><span class="kt">EQS 38361</span> <span class="kt bts">BTS CS</span></td></tr>
+    </table></div>
+    <div class="avvik">EQS 38361 nevner ikke prasugrel og tikagrelor.</div>
+    <p class="fotnote">Mer om antitrombotika: EQS 45802 «Lungemedisin – bronkoskopi, blødningsrisiko og antitrombotisk behandling».</p>
+
+    <h3>Drenstype og størrelse</h3>
+    <ul>
+      <li>Seldinger-teknikk prioriteres ved både pneumothorax og pleuravæske. <span class="kt">EQS 38361</span></li>
+      <li>Seldinger-dren opptil 12F passer for de fleste indikasjoner. <span class="kt bts">BTS CS</span></li>
+      <li>Pleurainfeksjon: <strong>≤ 14F</strong>. <span class="kt bts">BTS 2023</span></li>
+      <li>Planlagt talkpleurodese: større dren (14–18F). <span class="kt bts">BTS CS</span> <span class="kt ers">ERS 2026</span></li>
+      <li>Store dren ved ustabilt traume, hemothorax hos ustabil pasient, stor luftlekkasje eller respiratorbehandling. Over 32F er sjelden nødvendig. <span class="kt bts">BTS CS</span></li>
+    </ul>
+    <div class="avvik">EQS 38361 anbefaler &gt; 14F «ved mistanke om empyem». BTS 2023 anbefaler ≤ 14F ved pleurainfeksjon.</div>
+
+    <h3>Innstikksted og ultralyd</h3>
+    <ul>
+      <li>Dren ved pleuravæske skal legges UL- eller CT-veiledet. Markering gjøres rett før innstikk, med pasienten i samme stilling. <span class="kt">EQS 38361</span> <span class="kt bts">BTS CS</span></li>
+      <li>Sanntids-UL gir færre komplikasjoner og høyere suksess enn markering, og foretrekkes særlig ved små effusjoner og på intensiv. Markering med inngrep senere eller i annen stilling gir flere pneumothorax. <span class="kt ers">ERS 2026</span></li>
+      <li>Uten bildeveiledning legges dren i «triangle of safety»: lateral kant av m. pectoralis major, lateral kant av m. latissimus dorsi, og 5. interkostalrom nedad. Ikke gjennom brystvev eller store muskler. <span class="kt">EQS 38361</span></li>
+      <li>Triangle of safety er et egnet innstikksted hos under 30 %, og en rask UL-kontroll avdekket uegnet sted hos 17 %. <span class="kt ers">ERS 2026</span> Bruk UL når det er tilgjengelig, også ved pneumothorax. <span class="kt forslag">Forslag</span></li>
+      <li>Stikk over ribben for å skåne nerve-kar-bunten. <span class="kt bts">BTS CS</span></li>
+      <li>Aspirer luft eller væske med infiltrasjonsnålen før drenet legges. Ikke bruk makt med guidewire eller dilatator. <span class="kt">EQS 38361</span> <span class="kt bts">BTS CS</span></li>
+    </ul>
+
+    <h3>Feste</h3>
+    <ul>
+      <li>Seldinger- og klassiske dren sutureres alltid til hud. Slangen tapes i tillegg for å avlaste suturen. Tape koblinger ved fare for løsning. Dekk med transparent film. <span class="kt">EQS 38361</span></li>
+      <li>Pigtail festes med egnet festeplate. <span class="kt">EQS 38361</span></li>
+    </ul>
+    <div class="avvik">BTS CS anbefaler holdesutur på alle dren, også pigtail.</div>
+
+    <h3>Etter innleggelse</h3>
+    <ul>
+      <li>Røntgen thorax innen 1 time, vurdert av lege snarlig. CT ved usikkerhet. <span class="kt">EQS 38361</span></li>
+      <li>Prosedyrenotatet bør inneholde sutur, lengde ved hud, farge på væsken, instruks om tapping og klemming, kontrollbilde, hvem som kontaktes ved problemer, og hvordan låsen åpnes. <span class="kt bts">BTS CS</span></li>
+      <li>Operatøren forordner smertestillende, tromboseprofylakse og skylling. Sykepleier legger inn forordning i Avatar (thoraxdren ved luft, pleuradren ved væske). <span class="kt bts">BTS CS</span> <span class="kt">EQS 38361</span></li>
+    </ul>
+  </section>
+
+  <!-- STELL -->
+  <section class="fane" id="stell" aria-label="Drenasje og stell" hidden>
+    <h2 class="seksjonstit">Drenasje, sug, skylling og observasjon</h2>
+
+    <h3>Tapping av pleuravæske</h3>
+    <ul>
+      <li>På poliklinikken tappes inntil 1000 ml, og mengden føres i flytskjema. <span class="kt">EQS 38361</span></li>
+      <li>Videre tapping forordnes av utførende lege. <span class="kt">EQS 38361</span></li>
+      <li>Kontrollert tapping, for eksempel 500 ml per time. Maks 1,5 L ved én tapping. <span class="kt bts">BTS CS</span> Maks 1000–1500 ml av gangen, så steng i 15 minutter og vurder pasienten. <span class="kt aci">ACI</span></li>
+      <li><strong>Steng drenet straks</strong> ved hoste, brystsmerter, tetthetsfølelse eller økende dyspné (fare for reekspansjonsødem). <span class="kt bts">BTS CS</span></li>
+      <li>Ved betydelige symptomer, økende tungpust, brystsmerter eller subkutant emfysem: kontakt lege. <span class="kt">EQS 38361</span></li>
+    </ul>
+    <div class="avvik">EQS 38361: 500 ml, steng, observer minst 15 minutter, gjenta («500 ml hvert 15. minutt»). Det kan bli opptil 2 L i timen. EQS 5328: 500 ml hver 2. time. De to prosedyrene sier ulikt, og BTS bruker 500 ml per time som eksempel. Forslag: inntil 500 ml per time etter første tapping. <span class="kt forslag">Forslag</span></div>
+
+    <h3>Sug</h3>
+    <ul>
+      <li>Pneumothorax: ikke rutinemessig sug. Ved manglende reekspansjon etter 48 timer kan sug vurderes. <span class="kt">EQS 38361</span> <span class="kt bts">BTS CS</span></li>
+      <li>Pleuravæske: tappes vanligvis via pose. Ved behov for sug byttes til drenasjesett (Thopaz eller Atrium OASIS) på sengepost. <span class="kt">EQS 38361</span></li>
+      <li>Typisk sugestyrke <strong>−10 til −20 cmH₂O</strong> (1–2 kPa), avgjøres av lege. Avdelingen bør bruke samme enhet overalt. <span class="kt">EQS 5328</span> <span class="kt bts">BTS CS</span></li>
+      <li>Unngå sug rett etter innleggelse. Bruk lavt trykk med høyt volum. <span class="kt bts">BTS CS</span></li>
+      <li>Ved sug: virusfilter eller digitalt system (Thopaz). <span class="kt bts">BTS CS</span></li>
+      <li>Thopaz på vannlås («tyngdekraftmodus» eller «fysio») tilsvarer −8 cmH₂O. Thopaz trenger ikke stå under thoraxnivå. <span class="kt">EQS 5328</span></li>
+    </ul>
+    <div class="avvik">EQS 38361 skriver «10–20 mmH₂O» tre steder. Det er trolig en skrivefeil for cmH₂O. EQS 5328 bruker cmH₂O.</div>
+
+    <h3>Skylling</h3>
+    <ul>
+      <li>Pleuravæske: 10 ml sterilt NaCl 9 mg/ml x 4 per døgn, x 6 ved empyem eller svært blodig væske. Skyll med litt fart, aspirer tilbake og skyll videre til oppsamling. <span class="kt">EQS 5328</span> <span class="kt">EQS 38361</span></li>
+      <li>BTS anbefaler 30 ml hver 6.–8. time for små dren. <span class="kt bts">BTS CS</span> ACI bruker 10 ml, normalt 6 ganger i døgnet, kun ved væske eller empyem. <span class="kt aci">ACI</span></li>
+      <li>Pneumothoraxdren skylles ikke, unntatt etter pleurodese. <span class="kt">EQS 38361</span> <span class="kt">EQS 5328</span> <span class="kt aci">ACI</span></li>
+      <li>Trekk fra skyllevæske før volumet føres i kurven. Får du ikke aspirert noe, kontakt lege. <span class="kt">EQS 5328</span></li>
+    </ul>
+
+    <h3>Klemming og transport</h3>
+    <ul>
+      <li>Klem aldri et dren med synlig luftlekkasje. <span class="kt">EQS 38361</span> <span class="kt bts">BTS CS</span></li>
+      <li>Pneumothoraxdren stenges ikke under transport. Pose eller drenasjesett ved pleuravæske kan vanligvis stenges. <span class="kt">EQS 38361</span></li>
+      <li>Klemming bare etter forordning. Kontraindisert ved overtrykksventilasjon og NIV. <span class="kt aci">ACI</span></li>
+      <li>To thoraxtenger skal alltid ligge tilgjengelig. <span class="kt">EQS 5328</span></li>
+    </ul>
+
+    <h3>Observasjon</h3>
+    <div class="tabell-wrap"><table>
+      <tr><th>Kilde</th><th>Frekvens</th></tr>
+      <tr><td><span class="kt">EQS 5328</span></td><td>Hvert 30. minutt de første 2 timene, hver time de neste 4 timene, deretter ved hvert vaktskifte</td></tr>
+      <tr><td><span class="kt bts">BTS CS</span></td><td>Rett etter, ved 15 min, hvert 30. min i 1 time, deretter hver 4. time</td></tr>
+    </table></div>
+    <ul>
+      <li>Registrer på eget observasjonsskjema: volum og farge, svinging og bobling, koblinger, knekk, smerter, dyspné, subkutant emfysem og NEWS. <span class="kt">EQS 5328</span> <span class="kt bts">BTS CS</span></li>
+      <li>Drenasjesettet holdes under innstikksstedet og står oppreist (gjelder Atrium OASIS). Aseptisk teknikk ved bytte av beholder og slange. <span class="kt bts">BTS CS</span> <span class="kt">EQS 5328</span></li>
+      <li>Inspiser innstikksstedet minst hver tredje dag og ved behov. <span class="kt">EQS 5328</span> BTS anbefaler daglig kontroll. <span class="kt bts">BTS CS</span></li>
+      <li>Drenet slutter å svinge: oftest tett dren. Skyll og kontroller slangen for knekk. <span class="kt bts">BTS CS</span></li>
+    </ul>
+    <p class="fotnote">Detaljer om Thopaz og Atrium OASIS: EQS 5328 «Lungemedisin – Thoraxdrenasje – observasjon og stell».</p>
+  </section>
+
+  <!-- FJERNING -->
+  <section class="fane" id="fjerning" aria-label="Fjerning" hidden>
+    <h2 class="seksjonstit">Fjerning av dren</h2>
+    <ul>
+      <li>Utføres av lege. <span class="kt">EQS 38361</span> Opplærte sykepleiere kan fjerne dren. <span class="kt bts">BTS CS</span> <span class="kt forslag">Forslag</span></li>
+      <li>Beslutningen dokumenteres i journalen. <span class="kt aci">ACI</span></li>
+      <li>Ved pleuravæske kan drenet fjernes uten røntgen eller andre forberedelser. <span class="kt">EQS 38361</span></li>
+      <li>Pneumothorax: full reekspansjon og opphørt luftlekkasje. Klemmetest før fjerning er omdiskutert. <span class="kt bts">BTS CS</span></li>
+      <li>Sjekk INR (&lt; 1,5) og trombocytter (&gt; 50). <span class="kt">EQS 38361</span> Fjern helst mer enn 6 timer etter siste dose antikoagulasjon. <span class="kt aci">ACI</span></li>
+      <li>Verifiser drenstype og lås eller sutur. Pigtail må rettes ut (låsen åpnes) før fjerning. <span class="kt">EQS 38361</span> <span class="kt aci">ACI</span></li>
+    </ul>
+    <h3>Teknikk</h3>
+    <ol class="flyt">
+      <li>Desinfiser innstikksstedet og de første 10 cm av drenet. <span class="kt">EQS 38361</span></li>
+      <li>Fjern eventuell sutur. Åpne låsmekanismen på pigtail. <span class="kt">EQS 38361</span></li>
+      <li>Trekk drenet ut med et jevnt drag mens pasienten utfører Valsalva. Knip huden. <span class="kt bts">BTS CS</span><span class="avvik">EQS 38361 sier «under pågående kraftig ekspirasjon». BTS: tidspunkt i respirasjonen betyr lite så lenge pasienten utfører Valsalva.</span></li>
+      <li>Vaselinkompress eller Steristrips og tett bandasje. Plaster ved pigtail. <span class="kt">EQS 38361</span></li>
+      <li>Sjekk at drenstuppen er intakt. <span class="kt">EQS 38361</span></li>
+    </ol>
+    <h3>Etterpå</h3>
+    <ul>
+      <li>Pasienten hviler 1 time. Vurder røntgen thorax etter 2–4 timer. Bandasjen skiftes hver 48. time. <span class="kt">EQS 38361</span></li>
+      <li>Røntgen etter fjerning bør vurderes for å se etter ny væske eller pneumothorax. <span class="kt bts">BTS CS</span></li>
+    </ul>
+  </section>
+
+  <!-- TI REGLER -->
+  <section class="fane" id="regler" aria-label="Ti regler" hidden>
+    <h2 class="seksjonstit">Ti regler for å unngå komplikasjoner ved pleuradrenasje</h2>
+    <p class="fotnote">Fra EQS 38361. I samsvar med BTS CS 2023.</p>
+    <ol class="flyt">
+      <li>Ikke legg pleuradren på vakttid, unntatt i nødstilfeller.</li>
+      <li>Ikke fullfør en prosedyre hvis du er usikker.</li>
+      <li>Pneumothorax: ikke legg dren uten ytterligere bildeveiledning hvis du ikke får aspirert luft under lokalbedøvelse.</li>
+      <li>Pleuravæske: ikke legg dren utenfor triangle of safety uten ultralyd. Pneumothorax: ikke legg dren utenfor triangle of safety eller 5. interkostalrom uten ultralyd.</li>
+      <li>Pleuravæske: ikke legg dren uten ytterligere bildeveiledning hvis du ikke får aspirert væske under lokalbedøvelse.</li>
+      <li>Ikke legg dren gjennom brystvev.</li>
+      <li>Ikke bruk makt hvis guidewire eller kateter ikke glir lett.</li>
+      <li>Hvis drenet glir ut: ikke legg samme eller nytt dren i samme hull.</li>
+      <li>Ikke klem et pneumothoraxdren under transport.</li>
+      <li>Ikke steng et dren med synlig luftlekkasje.</li>
+    </ol>
+  </section>
+
+  <!-- KILDER -->
+  <section class="fane" id="kilder" aria-label="Kilder og avvik" hidden>
+    <h2 class="seksjonstit">Kilder og viktigste avvik</h2>
+
+    <h3>Viktigste avvik mellom EQS og nyere kilder</h3>
+    <div class="tabell-wrap"><table>
+      <tr><th>#</th><th>Tema</th><th>EQS</th><th>Nyere kilde</th></tr>
+      <tr><td>1</td><td>Enhet for sug</td><td>38361: «10–20 mmH₂O»</td><td>cmH₂O (5328, BTS CS). Trolig skrivefeil</td></tr>
+      <tr><td>2</td><td>Drensstørrelse ved empyem</td><td>38361: &gt; 14F. 38287: 10–14F</td><td>≤ 14F (BTS 2023)</td></tr>
+      <tr><td>3</td><td>Antibiotika ved straksallergi</td><td>38287: klindamycin alene</td><td>Klindamycin + ciprofloksacin (Hdir)</td></tr>
+      <tr><td>4</td><td>Peroral overgang</td><td>38287: trim-sulfa, amoksicillin eller cipro</td><td>Amoksicillin/klavulansyre (Hdir)</td></tr>
+      <tr><td>5</td><td>Varighet antibiotika</td><td>38287: 4–6 uker</td><td>21 døgn (Hdir)</td></tr>
+      <tr><td>6</td><td>Dren ved pleurainfeksjon</td><td>38287: pH &lt; 7,2</td><td>pH-, LD- og glukosealgoritme (BTS 2023)</td></tr>
+      <tr><td>7</td><td>Fibrinolyse</td><td>38287: ved langtrukkent forløp og lokulamenter</td><td>tPA + DNase når drenasjen har stoppet (BTS 2023)</td></tr>
+      <tr><td>8</td><td>Malign pleuravæske</td><td>38287: dren + pleurodese, IPC kan vurderes</td><td>Valg mellom IPC og pleurodese (BTS 2023)</td></tr>
+      <tr><td>9</td><td>Dren for pleurodese</td><td>38287: 10–14F</td><td>≥ 12F, helst 14–18F (BTS CS, ERS 2026)</td></tr>
+      <tr><td>10</td><td>Tappehastighet</td><td>38361: 500 ml hvert 15. min. 5328: 500 ml hver 2. time</td><td>For eksempel 500 ml per time (BTS CS)</td></tr>
+      <tr><td>11</td><td>Cytologivolum</td><td>38287: 25 ml</td><td>25–50 ml (BTS 2023)</td></tr>
+      <tr><td>12</td><td>Feste av pigtail</td><td>38361: festeplate</td><td>Holdesutur på alle dren (BTS CS)</td></tr>
+      <tr><td>13</td><td>Sjekkliste og samtykke</td><td>Ikke omtalt</td><td>Anbefalt (BTS CS, ERS 2026)</td></tr>
+      <tr><td>14</td><td>Lokalanestesi maksdose</td><td>Ikke omtalt</td><td>Lidokain 3 mg/kg, maks 250 mg (BTS CS)</td></tr>
+      <tr><td>15</td><td>Revisjonsfrist</td><td>38287 og 5328: passert 2022</td><td>–</td></tr>
+    </table></div>
+
+    <h3>Kilder</h3>
+    <ul>
+      <li>St. Olavs hospital. EQS 38361 Lungemedisin – Thoraxdren – forberedelse, innleggelse og fjerning av dren. Rev. 1.3, 2026. Forfatter Håkon Olav Leira.</li>
+      <li>St. Olavs hospital. EQS 38287 Lungemedisin – Pleuravæske, parapneumonisk effusjon og empyem. Rev. 1.1, 2019. Forfatter Håkon Olav Leira.</li>
+      <li>St. Olavs hospital. EQS 5328 Lungemedisin – Thoraxdrenasje – observasjon og stell. Rev. 1.6, 2019. Forfattere Solfrid Jakobsen Lunde og Bente Storø.</li>
+      <li>Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. <em>Thorax</em> 2023;78(Suppl 3):1–42. <a href="https://doi.org/10.1136/thorax-2022-219784">doi:10.1136/thorax-2022-219784</a></li>
+      <li>Asciak R, Bedawi EO, Bhatnagar R, et al. British Thoracic Society Clinical Statement on pleural procedures. <em>Thorax</em> 2023;78(Suppl 3):43–68. <a href="https://doi.org/10.1136/thorax-2022-219371">doi:10.1136/thorax-2022-219371</a></li>
+      <li>Hassan M, Addala D, Asciak R, et al. ERS statement on ultrasound-guided interventions in respiratory disease. <em>Eur Respir J</em> 2026;68:2501902. <a href="https://doi.org/10.1183/13993003.01902-2025">doi:10.1183/13993003.01902-2025</a></li>
+      <li>Helsedirektoratet. Nasjonal faglig retningslinje for antibiotikabruk i sykehus. Empyem. Siste faglige endring 8. november 2023. <a href="https://www.helsedirektoratet.no/retningslinjer/antibiotika-i-sykehus/luftveisinfeksjoner-nedre/empyem">helsedirektoratet.no</a></li>
+      <li>Agency for Clinical Innovation. Pleural drains in adults – a consensus guideline. NSW 2016, mindre oppdatering 2025. <a href="https://aci.health.nsw.gov.au/networks/respiratory/resources/pleural-drains-in-adults">aci.health.nsw.gov.au</a></li>
+    </ul>
+  </section>
+</div>
+
+<footer>
+  Lungemedisinsk avdeling, St. Olavs hospital · Faglig ansvarlig: Håkon Olav Leira · Utkast desember 2026<br>
+  Oppslagsverk for leger. Erstatter ikke EQS. Inneholder ingen pasientopplysninger.
+</footer>
+
+<script>
+(function(){
+  const knapper = document.querySelectorAll('.faner button');
+  const faner = document.querySelectorAll('section.fane');
+  function vis(id, push){
+    if(!document.getElementById(id) || !document.getElementById(id).classList.contains('fane')) id='flytskjema';
+    faner.forEach(f => f.hidden = (f.id !== id));
+    knapper.forEach(b => b.setAttribute('aria-selected', b.dataset.fane === id ? 'true':'false'));
+    if(push) history.replaceState(null,'','#'+id);
+  }
+  function topp(){ window.scrollTo({top: document.querySelector('.faner').offsetTop - 4}); }
+  knapper.forEach(b => b.addEventListener('click', () => { vis(b.dataset.fane, true); topp(); }));
+  document.querySelectorAll('[data-gaa]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); vis(a.dataset.gaa, true); topp(); }));
+  vis(location.hash.replace('#','') || 'flytskjema', false);
+  window.addEventListener('hashchange', () => vis(location.hash.replace('#',''), false));
+})();
+</script>
+</body>
+</html>
